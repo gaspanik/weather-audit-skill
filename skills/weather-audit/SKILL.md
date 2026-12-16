@@ -6,7 +6,7 @@ description: >-
   tree directly through the Plugin API, and delivers the verdict as a compact
   scored report plus a weather forecast — score table, today's Figma weather,
   and top 3 improvements, with full details available on request. Figma
-  Design Agent edition. Part of KMRVID Figma Skills, a 31-skill bundle
+  Design Agent edition. Part of KMRVID Figma Skills, a 40-skill bundle
   covering AI-slop-resistant page generation, multi-layout exploration,
   layer cleanup, accessibility checks, and tokenization:
   kmrvidskills.dev/en/figma/
@@ -14,7 +14,7 @@ description: >-
 
 # Weather Audit — Figma AI-Readiness Forecast (Figma edition)
 
-**Ver:** ver.202610191253
+**Ver:** ver.202612161236
 
 Evaluate whether the selected frame is structured in a way that allows AI to implement it accurately — then deliver the verdict as a weather forecast.
 
